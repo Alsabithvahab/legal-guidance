@@ -15,7 +15,7 @@ const legalServicesData = {
             { name: 'Saket District Court', address: 'Press Enclave Marg, Saket - 110017', phone: '011-26519666', hours: 'Mon-Sat 10AM-5PM', lat: 28.5270, lng: 77.2167 }
         ],
         lawyers: [
-            { name: 'Adv. Rajesh Kumar Sharma', specialization: 'Criminal Law, IPC', address: 'Chamber 204, Delhi High Court', phone: '+91-9810001234', hours: 'Mon-Sat 10AM-6PM', lat: 28.6235, lng: 77.2418 },
+            { name: 'Adv. Rajesh Kumar Sharma', specialization: 'Criminal Law, BNS', address: 'Chamber 204, Delhi High Court', phone: '+91-9810001234', hours: 'Mon-Sat 10AM-6PM', lat: 28.6235, lng: 77.2418 },
             { name: 'Adv. Priya Mehta & Associates', specialization: 'Family Law, Divorce, Custody', address: 'Lawyers Chambers, Patiala House', phone: '+91-9810005678', hours: 'Mon-Fri 9AM-7PM', lat: 28.6175, lng: 77.2415 },
             { name: 'Adv. Suresh Nair', specialization: 'Consumer Protection, Labour Law', address: '45 Barakhamba Road, New Delhi', phone: '+91-9810009012', hours: 'Mon-Sat 11AM-6PM', lat: 28.6271, lng: 77.2252 }
         ],

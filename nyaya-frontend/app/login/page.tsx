@@ -66,7 +66,10 @@ function LoginContent() {
                     </div>
 
                     <div style={{ marginBottom: '24px' }}>
-                        <label style={{ display: 'block', fontSize: '0.82rem', color: '#D4CCBE', marginBottom: '6px', fontWeight: '500' }}>Password</label>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
+                            <label style={{ fontSize: '0.82rem', color: '#D4CCBE', fontWeight: '500' }}>Password</label>
+                            <Link href="/forgot-password" style={{ fontSize: '0.75rem', color: '#C9A227', textDecoration: 'none', fontWeight: '600' }}>Forgot password?</Link>
+                        </div>
                         <div style={{ position: 'relative' }}>
                             <Lock size={16} color="#9E9689" style={{ position: 'absolute', left: '14px', top: '50%', transform: 'translateY(-50%)' }} />
                             <input type={showPass ? 'text' : 'password'} value={password} onChange={e => setPassword(e.target.value)} required

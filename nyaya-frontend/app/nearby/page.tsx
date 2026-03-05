@@ -1,7 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
-import { AuthProvider } from '../context/AuthContext';
 import { MapPin, Phone, Clock, Scale, Users, Gavel, Shield, PenTool, Search, LocateFixed, AlertCircle, Loader } from 'lucide-react';
+import MapWrapper from './MapWrapper';
 
 const serviceTypes = [
     { key: 'all', label: 'All Services', icon: Scale },
@@ -107,16 +107,33 @@ async function fetchOverpassServices(lat: number, lng: number, radius = 10000): 
         out center;
     `;
 
-    const response = await fetch('https://overpass-api.de/api/interpreter', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/x-www-form-urlencoded'
-        },
-        body: `data=${encodeURIComponent(query)}`
-    });
+    let response;
+    try {
+        // Try the main Overpass API endpoint
+        response = await fetch('https://overpass-api.de/api/interpreter', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+                'Accept': 'application/json'
+            },
+            body: `data=${encodeURIComponent(query)}`
+        });
 
-    if (!response.ok) {
-        throw new Error('Failed to fetch from Overpass API');
+        if (!response.ok) throw new Error('Main API failed');
+    } catch (err) {
+        // Fallback to Kumi Systems Overpass instance if the main one is rate-limiting or blocking us
+        response = await fetch('https://overpass.kumi.systems/api/interpreter', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+                'Accept': 'application/json'
+            },
+            body: `data=${encodeURIComponent(query)}`
+        });
+    }
+
+    if (!response || !response.ok) {
+        throw new Error('Failed to fetch from Overpass APIs');
     }
 
     const data = await response.json();
@@ -220,19 +237,46 @@ export default function NearbyPage() {
                 setLocating(false);
             },
             (err) => {
-                setLocating(false);
+                // Determine error message
                 switch (err.code) {
                     case err.PERMISSION_DENIED:
                         setLocationError('Location access denied. Please allow location permission in your browser settings, then try again.');
                         break;
                     case err.POSITION_UNAVAILABLE:
-                        setLocationError('Location unavailable. Please type your city manually.');
+                        setLocationError('Location unavailable continuously.');
                         break;
                     default:
-                        setLocationError('Could not retrieve location. Please type your city manually.');
+                        // Instead of just failing, let's try a fallback IP API if HTTPS isn't working
+                        if (window.location.protocol !== 'https:' && window.location.hostname !== 'localhost') {
+                            setLocationError('Geolocation requires HTTPS. Using IP fallback instead...');
+                        } else {
+                            setLocationError('Could not retrieve exact location. Trying IP fallback...');
+                        }
                 }
+
+                // Fallback to IP-based location
+                fetch('https://ipapi.co/json/')
+                    .then(res => res.json())
+                    .then(async (data) => {
+                        if (data.latitude && data.longitude) {
+                            setUserCoords({ lat: data.latitude, lng: data.longitude });
+                            const foundCity = data.city || data.region;
+                            setDetectedCity(foundCity);
+                            setCustomCity(foundCity);
+                            setLocationError(''); // Clear error if fallback succeeds
+                            await performSearch(data.latitude, data.longitude, foundCity || 'Your Location');
+                        } else {
+                            setLocationError('Location unavailable. Please type your city manually.');
+                        }
+                    })
+                    .catch(() => {
+                        setLocationError('Location unavailable. Please type your city manually.');
+                    })
+                    .finally(() => {
+                        setLocating(false);
+                    });
             },
-            { enableHighAccuracy: true, timeout: 10000 }
+            { enableHighAccuracy: true, timeout: 5000 }
         );
     };
 
@@ -374,10 +418,18 @@ export default function NearbyPage() {
                 {/* Results */}
                 {!loading && !locating && searched && (
                     <>
-                        <div style={{ marginBottom: '16px', color: '#9E9689', fontSize: '0.85rem' }}>
+                        <div style={{ marginBottom: '20px', color: '#9E9689', fontSize: '0.85rem' }}>
                             Showing <strong style={{ color: '#C9A227' }}>{filtered.length}</strong> results within 10km of{' '}
                             <strong style={{ color: '#F1E8D8' }}>{city}</strong>
                             {userCoords && searchCoords && userCoords.lat === searchCoords.lat && <span style={{ color: '#34d399', marginLeft: '8px' }}>📍 (Near your location)</span>}
+                        </div>
+
+                        {/* Embedded Map */}
+                        <div style={{ marginBottom: '24px', borderRadius: '12px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.1)' }}>
+                            <MapWrapper
+                                items={filtered}
+                                center={searchCoords || { lat: 20.5937, lng: 78.9629 }}
+                            />
                         </div>
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '16px' }}>

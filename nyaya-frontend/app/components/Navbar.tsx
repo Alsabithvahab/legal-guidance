@@ -3,12 +3,13 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
-import { Scale, MessageSquare, FileText, MapPin, History, LogOut, Menu, X, Shield } from 'lucide-react';
+import { Scale, MessageSquare, FileText, MapPin, History, LogOut, Menu, X, Shield, Landmark } from 'lucide-react';
 
 const navLinks = [
     { href: '/chat', label: 'Legal Chat', icon: MessageSquare },
     { href: '/documents', label: 'Documents', icon: FileText },
     { href: '/nearby', label: 'Find Help', icon: MapPin },
+    { href: '/services', label: 'Gov Services', icon: Landmark },
     { href: '/history', label: 'History', icon: History },
 ];
 

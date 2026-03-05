@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "NyayaAI – Intelligent Legal Guidance System",
   description: "Get AI-powered legal guidance, document analysis, and find nearby legal services across India. Powered by NyayaAI.",
-  keywords: "legal help India, AI lawyer, legal advice, IPC sections, consumer rights, legal aid",
+  keywords: "legal help India, AI lawyer, legal advice, BNS sections, consumer rights, legal aid",
 };
 
 export default function RootLayout({

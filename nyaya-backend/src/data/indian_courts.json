@@ -1,0 +1,184 @@
+[
+  {
+    "court_id": "1",
+    "type": "Supreme Court",
+    "court_name": "Supreme Court of India",
+    "state": "Delhi",
+    "city": "New Delhi"
+  },
+  {
+    "court_id": "2",
+    "type": "High Court",
+    "court_name": "Allahabad High Court",
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj"
+  },
+  {
+    "court_id": "3",
+    "type": "High Court",
+    "court_name": "Andhra Pradesh High Court",
+    "state": "Andhra Pradesh",
+    "city": "Amaravati"
+  },
+  {
+    "court_id": "4",
+    "type": "High Court",
+    "court_name": "Bombay High Court",
+    "state": "Maharashtra",
+    "city": "Mumbai"
+  },
+  {
+    "court_id": "5",
+    "type": "High Court",
+    "court_name": "Calcutta High Court",
+    "state": "West Bengal",
+    "city": "Kolkata"
+  },
+  {
+    "court_id": "6",
+    "type": "High Court",
+    "court_name": "Chhattisgarh High Court",
+    "state": "Chhattisgarh",
+    "city": "Bilaspur"
+  },
+  {
+    "court_id": "7",
+    "type": "High Court",
+    "court_name": "Delhi High Court",
+    "state": "Delhi",
+    "city": "New Delhi"
+  },
+  {
+    "court_id": "8",
+    "type": "High Court",
+    "court_name": "Gauhati High Court",
+    "state": "Assam",
+    "city": "Guwahati"
+  },
+  {
+    "court_id": "9",
+    "type": "High Court",
+    "court_name": "Gujarat High Court",
+    "state": "Gujarat",
+    "city": "Ahmedabad"
+  },
+  {
+    "court_id": "10",
+    "type": "High Court",
+    "court_name": "Himachal Pradesh High Court",
+    "state": "Himachal Pradesh",
+    "city": "Shimla"
+  },
+  {
+    "court_id": "11",
+    "type": "High Court",
+    "court_name": "Jammu & Kashmir and Ladakh High Court",
+    "state": "Jammu and Kashmir",
+    "city": "Srinagar/Jammu"
+  },
+  {
+    "court_id": "12",
+    "type": "High Court",
+    "court_name": "Jharkhand High Court",
+    "state": "Jharkhand",
+    "city": "Ranchi"
+  },
+  {
+    "court_id": "13",
+    "type": "High Court",
+    "court_name": "Karnataka High Court",
+    "state": "Karnataka",
+    "city": "Bengaluru"
+  },
+  {
+    "court_id": "14",
+    "type": "High Court",
+    "court_name": "Kerala High Court",
+    "state": "Kerala",
+    "city": "Kochi"
+  },
+  {
+    "court_id": "15",
+    "type": "High Court",
+    "court_name": "Madhya Pradesh High Court",
+    "state": "Madhya Pradesh",
+    "city": "Jabalpur"
+  },
+  {
+    "court_id": "16",
+    "type": "High Court",
+    "court_name": "Madras High Court",
+    "state": "Tamil Nadu",
+    "city": "Chennai"
+  },
+  {
+    "court_id": "17",
+    "type": "High Court",
+    "court_name": "Manipur High Court",
+    "state": "Manipur",
+    "city": "Imphal"
+  },
+  {
+    "court_id": "18",
+    "type": "High Court",
+    "court_name": "Meghalaya High Court",
+    "state": "Meghalaya",
+    "city": "Shillong"
+  },
+  {
+    "court_id": "19",
+    "type": "High Court",
+    "court_name": "Orissa High Court",
+    "state": "Odisha",
+    "city": "Cuttack"
+  },
+  {
+    "court_id": "20",
+    "type": "High Court",
+    "court_name": "Patna High Court",
+    "state": "Bihar",
+    "city": "Patna"
+  },
+  {
+    "court_id": "21",
+    "type": "High Court",
+    "court_name": "Punjab and Haryana High Court",
+    "state": "Punjab/Haryana",
+    "city": "Chandigarh"
+  },
+  {
+    "court_id": "22",
+    "type": "High Court",
+    "court_name": "Rajasthan High Court",
+    "state": "Rajasthan",
+    "city": "Jodhpur"
+  },
+  {
+    "court_id": "23",
+    "type": "High Court",
+    "court_name": "Sikkim High Court",
+    "state": "Sikkim",
+    "city": "Gangtok"
+  },
+  {
+    "court_id": "24",
+    "type": "High Court",
+    "court_name": "Telangana High Court",
+    "state": "Telangana",
+    "city": "Hyderabad"
+  },
+  {
+    "court_id": "25",
+    "type": "High Court",
+    "court_name": "Tripura High Court",
+    "state": "Tripura",
+    "city": "Agartala"
+  },
+  {
+    "court_id": "26",
+    "type": "High Court",
+    "court_name": "Uttarakhand High Court",
+    "state": "Uttarakhand",
+    "city": "Nainital"
+  }
+]

@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const authMiddleware = require('../middleware/auth');
 const supabase = require('../services/supabaseClient');
-const { getLegalGuidance } = require('../services/geminiService');
+const { getLegalGuidance, analyzeDocument, askAboutDocument, extractTextFromImage } = require('../services/aiService');
 
 // In-memory fallback (used when Supabase tables don't exist yet)
 const inMemorySessions = {};
@@ -70,9 +70,9 @@ router.post('/message', authMiddleware, async (req, res) => {
             const result = await getLegalGuidance(message, messages.slice(0, -1));
             aiText = result.text;
             category = result.category;
-        } catch (geminiErr) {
-            console.error('Gemini error:', geminiErr.message || geminiErr);
-            return res.status(500).json({ error: `AI service error: ${geminiErr.message || 'Check GEMINI_API_KEY in .env'}` });
+        } catch (aiErr) {
+            console.error('AI Service error:', aiErr.message || aiErr);
+            return res.status(500).json({ error: `AI service error: ${aiErr.message || 'AI service is currently unavailable'}` });
         }
 
         const aiMsg = { role: 'ai', content: aiText, timestamp: new Date().toISOString() };
@@ -84,11 +84,35 @@ router.post('/message', authMiddleware, async (req, res) => {
 
         const cleanCategory = (category || 'Other').replace(/\s*\(.*?\)/, '').trim() || 'Other';
 
+        // 5. Add verification metadata if document referenced
+        let verification = null;
+        if (aiText.toLowerCase().includes('document') || aiText.toLowerCase().includes('verified')) {
+            const { data: latestDoc } = await supabase
+                .from('documents')
+                .select('blockchain_hash, blockchain_tx, original_name')
+                .eq('user_id', userId)
+                .order('created_at', { ascending: false })
+                .limit(1)
+                .single();
+
+            if (latestDoc && latestDoc.blockchain_hash) {
+                verification = {
+                    status: 'verified',
+                    hash: latestDoc.blockchain_hash,
+                    tx: latestDoc.blockchain_tx,
+                    filename: latestDoc.original_name
+                };
+                // Persist verification in message history
+                aiMsg.verification = verification;
+            }
+        }
+
+        // 4. Update session (moved after verification check to include it in history)
         await saveSession(session, messages, title, cleanCategory, useSupabase);
 
-        res.json({ sessionId: session.id, message: aiMsg, category: cleanCategory, title });
+        res.json({ sessionId: session.id, message: aiMsg, category: cleanCategory, title, verification });
     } catch (err) {
-        console.error('Chat error:', err.message || err);
+        console.error('CRITICAL CHAT ERROR:', err);
         res.status(500).json({ error: `Server error: ${err.message || 'Unknown error'}` });
     }
 });

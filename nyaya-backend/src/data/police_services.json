@@ -1,0 +1,162 @@
+[
+    {
+        "service_id": 1,
+        "service_name": "FIR Registration",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS Section 173 (formerly CrPC 154)",
+        "description": "Register First Information Report for cognizable offences"
+    },
+    {
+        "service_id": 2,
+        "service_name": "Online FIR Filing",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS Section 173 (formerly CrPC 154)",
+        "description": "File FIR through online police portal"
+    },
+    {
+        "service_id": 3,
+        "service_name": "FIR Status Check",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Check the status of registered FIR"
+    },
+    {
+        "service_id": 4,
+        "service_name": "FIR Copy Download",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS Section 173 (formerly CrPC 154)",
+        "description": "Download copy of FIR registered in police station"
+    },
+    {
+        "service_id": 5,
+        "service_name": "FIR Amendment Request",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Request correction in FIR details"
+    },
+    {
+        "service_id": 6,
+        "service_name": "Complaint Registration",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Submit complaint to police station"
+    },
+    {
+        "service_id": 7,
+        "service_name": "Lost Document Report",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Report lost documents like ID cards or certificates"
+    },
+    {
+        "service_id": 8,
+        "service_name": "Cyber Crime Complaint",
+        "category": "Police Service",
+        "department": "Cyber Crime Cell",
+        "law_section": "IT Act",
+        "description": "Report online fraud or cyber crimes"
+    },
+    {
+        "service_id": 9,
+        "service_name": "Police Verification",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "Police Rules",
+        "description": "Apply for police background verification"
+    },
+    {
+        "service_id": 10,
+        "service_name": "Missing Person Complaint",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Report missing person case"
+    },
+    {
+        "service_id": 11,
+        "service_name": "Stolen Vehicle Complaint",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "BNSS",
+        "description": "Report stolen vehicle"
+    },
+    {
+        "service_id": 12,
+        "service_name": "Domestic Violence Complaint",
+        "category": "Legal Service",
+        "department": "Police",
+        "law_section": "Protection of Women from Domestic Violence Act",
+        "description": "Report domestic violence"
+    },
+    {
+        "service_id": 13,
+        "service_name": "Harassment Complaint",
+        "category": "Legal Service",
+        "department": "Police",
+        "law_section": "BNS (formerly IPC)",
+        "description": "File harassment complaint"
+    },
+    {
+        "service_id": 14,
+        "service_name": "Women Helpline Complaint",
+        "category": "Police Service",
+        "department": "Women Police Wing",
+        "law_section": "BNS (formerly IPC)",
+        "description": "Register complaint through women helpline"
+    },
+    {
+        "service_id": 15,
+        "service_name": "Senior Citizen Protection Complaint",
+        "category": "Police Service",
+        "department": "State Police",
+        "law_section": "Senior Citizen Act",
+        "description": "Report abuse against senior citizens"
+    },
+    {
+        "service_id": 16,
+        "service_name": "Child Abuse Complaint",
+        "category": "Legal Service",
+        "department": "Police",
+        "law_section": "POCSO Act",
+        "description": "Report child abuse cases"
+    },
+    {
+        "service_id": 17,
+        "service_name": "Traffic Violation Complaint",
+        "category": "Police Service",
+        "department": "Traffic Police",
+        "law_section": "Motor Vehicles Act",
+        "description": "Report traffic violation"
+    },
+    {
+        "service_id": 18,
+        "service_name": "Noise Pollution Complaint",
+        "category": "Police Service",
+        "department": "Police Department",
+        "law_section": "Environmental Laws",
+        "description": "Report noise disturbance"
+    },
+    {
+        "service_id": 19,
+        "service_name": "Public Nuisance Complaint",
+        "category": "Police Service",
+        "department": "Police Department",
+        "law_section": "BNS (formerly IPC)",
+        "description": "Report public nuisance activities"
+    },
+    {
+        "service_id": 20,
+        "service_name": "Property Dispute Complaint",
+        "category": "Legal Service",
+        "department": "Police/Court",
+        "law_section": "Civil Law",
+        "description": "Register complaint regarding property dispute"
+    }
+]

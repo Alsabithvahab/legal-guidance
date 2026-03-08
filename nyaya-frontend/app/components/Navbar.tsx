@@ -3,15 +3,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
-import { Scale, MessageSquare, FileText, MapPin, History, LogOut, Menu, X, Shield, Landmark } from 'lucide-react';
-
-const navLinks = [
-    { href: '/chat', label: 'Legal Chat', icon: MessageSquare },
-    { href: '/documents', label: 'Documents', icon: FileText },
-    { href: '/nearby', label: 'Find Help', icon: MapPin },
-    { href: '/services', label: 'Gov Services', icon: Landmark },
-    { href: '/history', label: 'History', icon: History },
-];
+import { Scale, LogOut, Menu, X, Shield, Landmark } from 'lucide-react';
 
 export default function Navbar() {
     const { user, logout } = useAuth();
@@ -51,19 +43,7 @@ export default function Navbar() {
 
                 {/* Desktop Nav */}
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }} className="desktop-nav">
-                    {user && navLinks.map(({ href, label, icon: Icon }) => (
-                        <Link key={href} href={href} style={{
-                            display: 'flex', alignItems: 'center', gap: '6px',
-                            padding: '8px 14px', borderRadius: '8px', fontSize: '0.85rem', fontWeight: '500',
-                            color: pathname === href ? '#C9A227' : '#D4CCBE',
-                            background: pathname === href ? 'rgba(201, 162, 39, 0.1)' : 'transparent',
-                            border: pathname === href ? '1px solid rgba(201, 162, 39, 0.3)' : '1px solid transparent',
-                            transition: 'all 0.2s ease'
-                        }}>
-                            <Icon size={15} />
-                            {label}
-                        </Link>
-                    ))}
+                    {/* Navigation links moved to Sidebar */}
                 </div>
 
                 {/* Auth area */}
@@ -109,15 +89,9 @@ export default function Navbar() {
                     background: '#2A2A2E', borderBottom: '1px solid rgba(201, 162, 39, 0.2)',
                     padding: '16px'
                 }}>
-                    {user && navLinks.map(({ href, label, icon: Icon }) => (
-                        <Link key={href} href={href} onClick={() => setMobileOpen(false)} style={{
-                            display: 'flex', alignItems: 'center', gap: '10px',
-                            padding: '12px 16px', color: '#F1E8D8', fontSize: '0.95rem',
-                            borderRadius: '8px', marginBottom: '4px'
-                        }}>
-                            <Icon size={18} /> {label}
-                        </Link>
-                    ))}
+                    <div style={{ color: '#9E9689', fontSize: '0.9rem', textAlign: 'center' }}>
+                        Navigation moved to the left sidebar.
+                    </div>
                 </div>
             )}
 

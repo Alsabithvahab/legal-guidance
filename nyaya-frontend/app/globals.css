@@ -143,6 +143,51 @@ a:hover { color: var(--gold); }
   to { transform: rotate(360deg); }
 }
 
+@keyframes dot-flashing {
+  0% { background-color: var(--gold); }
+  50%, 100% { background-color: rgba(201, 162, 39, 0.2); }
+}
+
+.dot-flashing {
+  position: relative;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--gold);
+  color: var(--gold);
+  animation: dot-flashing 1s infinite linear alternate;
+  animation-delay: 0.5s;
+}
+
+.dot-flashing::before, .dot-flashing::after {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  top: 0;
+}
+
+.dot-flashing::before {
+  left: -12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--gold);
+  color: var(--gold);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 0s;
+}
+
+.dot-flashing::after {
+  left: 12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: var(--gold);
+  color: var(--gold);
+  animation: dot-flashing 1s infinite alternate;
+  animation-delay: 1s;
+}
+
 .animate-fade-up {
   animation: fadeInUp 0.5s ease forwards;
 }
@@ -173,12 +218,34 @@ a:hover { color: var(--gold); }
 }
 
 .chat-message-ai {
-  background: var(--card-bg);
-  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px 18px 18px 4px;
   padding: 16px 20px;
   max-width: 85%;
   align-self: flex-start;
+  backdrop-filter: blur(10px);
+}
+
+.suggestion-bubble {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.suggestion-bubble:hover {
+  background: rgba(201, 162, 39, 0.08);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
 
 /* Legal response card */

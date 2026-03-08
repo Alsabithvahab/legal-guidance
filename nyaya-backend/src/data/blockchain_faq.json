@@ -1,0 +1,23 @@
+[
+    {
+        "id": "bc_verification_needs",
+        "question": "Do I need a dataset for blockchain document verification?",
+        "answer": "No, traditional datasets (like training data for AI) are **not needed** for blockchain verification. Blockchain verification relies on a one-to-one cryptographic process: \n1. **Hashing**: A unique 'fingerprint' (SHA-256 hash) is generated for each document. \n2. **Ledger**: This hash is stored on a blockchain ledger. \nTo verify a document, the system simply re-generates the hash and checks if it matches the one stored on the ledger. It works piece-by-piece, not by analyzing patterns in a large dataset.",
+        "category": "Blockchain",
+        "keywords": "blockchain, dataset, verification, hash, sha256, integrity"
+    },
+    {
+        "id": "bc_how_it_works",
+        "question": "How does this project use blockchain for document verification?",
+        "answer": "This project implements document integrity using a process called 'Anchoring': \n1. **Upload**: When you upload a document, the system calculates its SHA-256 hash. \n2. **Anchor**: This hash is 'anchored' to a blockchain (simulated in this version), returning a Transaction ID (TxHash). \n3. **Verify**: At any time, you can verify if a document has been tampered with by comparing its current hash against the hash recorded on the blockchain at the time of upload.",
+        "category": "Blockchain",
+        "keywords": "how it works, anchoring, txhash, fingerprint, tamper-proof, trial"
+    },
+    {
+        "id": "bc_legal_validity",
+        "question": "Is blockchain-verified evidence admissible in Indian courts?",
+        "answer": "Yes, under the **Bharatiya Sakshya Adhiniyam (BSA), 2023**, electronic records are primary evidence if their integrity can be proven. Blockchain provides a clear 'Chain of Custody' and a timestamped audit trail, which helps satisfy the court's requirements for the authenticity of digital documents (formerly Section 65B of IEA, now enhanced in BSA).",
+        "category": "Blockchain",
+        "keywords": "bsa, evidence, admissible, court, legal, 65b, digital signature"
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "id": "bnss_intro",
+        "question": "What is Bharatiya Nagarik Suraksha Sanhita (BNSS)?",
+        "answer": "The Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 is the procedural law for criminal justice in India, replacing the Code of Criminal Procedure (CrPC) of 1973. It was enacted to simplify procedures, increase transparency, and incorporate digital/electronic evidence at every stage.",
+        "category": "General",
+        "keywords": "history, crpc replacement, purpose, enactment, 2023"
+    },
+    {
+        "id": "bnss_fir",
+        "question": "What is FIR under BNSS and how to file it?",
+        "answer": "Under BNSS, an FIR (First Information Report) can be filed at any police station regardless of jurisdiction (Zero FIR). Section 173 of BNSS allows for 'e-FIR' where a person can report a crime electronically. For crimes punishable by 3-7 years, a 'Preliminary Enquiry' may be conducted within 14 days before registering a full FIR.",
+        "category": "FIR",
+        "keywords": "first information report, e-fir, zero fir, online fir, procedure"
+    },
+    {
+        "id": "bnss_arrest_rights",
+        "question": "What are the rights of an arrested person under BNSS?",
+        "answer": "An arrested person has the right to: (1) Know grounds of arrest, (2) Right to a lawyer of choice, (3) Right to inform a relative/friend, (4) Medical examination, and (5) Production before a Magistrate within 24 hours. BNSS also mandates that no person should be arrested for an offence punishable by less than 3 years without prior permission of an officer not below the rank of DSP.",
+        "category": "Arrest",
+        "keywords": "arrest rights, custody, lawyer, magistrate, 24 hours"
+    },
+    {
+        "id": "bnss_bail",
+        "question": "What is bail and how is it granted under BNSS?",
+        "answer": "Bail is the temporary release of an accused person awaiting trial. BNSS distinguishes between Bailable offences (where bail is a right) and Non-Bailable offences (where bail is the court's discretion). 'Anticipatory Bail' can be sought if someone fears arrest for a non-bailable offence. BNSS also introduces mandatory bail for first-time offenders who have served 1/3rd of their potential sentence during trial.",
+        "category": "Bail",
+        "keywords": "bail rules, anticipatory bail, bailable, non-bailable, bond"
+    },
+    {
+        "id": "bnss_investigation",
+        "question": "How is investigation conducted under BNSS?",
+        "answer": "BNSS mandates the use of technology in investigation. Audio-video recording of search and seizure is now compulsory. For offences with punishment of 7 years or more, forensic experts must visit the crime scene. The police must file a 'Charge Sheet' within 60 or 90 days depending on the offence's severity.",
+        "category": "Investigation",
+        "keywords": "investigation, charge sheet, forensics, audio video recording, evidence"
+    },
+    {
+        "id": "bnss_trial",
+        "question": "What is a criminal trial under BNSS?",
+        "answer": "A criminal trial under BNSS begins after the framing of charges. It involves Examination-in-chief, Cross-examination by the opposite party, and Re-examination. BNSS streamlines trials by allowing for electronic appearances and specifying timelines for delivering judgments (within 30-45 days after the conclusion of arguments).",
+        "category": "Trial",
+        "keywords": "trial process, witness, conviction, acquittal, judge, prosecutor"
+    },
+    {
+        "id": "bnss_evidence_witness",
+        "question": "What is witness testimony and evidence under BNSS?",
+        "answer": "Under the new framework (BNSS & BSA), all electronic and digital records are treated as primary evidence. Witnesses can be summoned via electronic means. There are provisions for witness protection and harsh penalties for perjury (lying in court).",
+        "category": "Evidence",
+        "keywords": "witness protection, perjury, testimony, digital evidence"
+    },
+    {
+        "id": "bnss_search_seizure",
+        "question": "Powers of search and seizure under BNSS?",
+        "answer": "Section 185 of BNSS defines powers of search. A search warrant is generally required unless there's an emergency. All search and seizure operations must be audio-videographed, and the list of seized items must be signed by at least two independent witnesses and provided to the person searched.",
+        "category": "Police Powers",
+        "keywords": "search warrant, seizure, raid, police powers"
+    },
+    {
+        "id": "bnss_commencement",
+        "question": "When did BNSS come into effect?",
+        "answer": "The Bharatiya Nagarik Suraksha Sanhita (BNSS) became effective on July 1, 2024, parallel to the BNS and BSA.",
+        "category": "General",
+        "keywords": "date, implementation, effective, crpc"
+    }
+]

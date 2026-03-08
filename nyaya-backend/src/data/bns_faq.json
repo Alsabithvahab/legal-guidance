@@ -1,0 +1,79 @@
+[
+    {
+        "id": "bns_intro",
+        "question": "What is Bharatiya Nyaya Sanhita (BNS)?",
+        "answer": "The Bharatiya Nyaya Sanhita (BNS), 2023 is the primary criminal code of India. It was enacted in 2023 to replace the colonial-era Indian Penal Code (IPC) of 1860. It aims to modernize the legal system with a focus on justice rather than mere punishment, incorporating new offences like organized crime and terrorism while introducing community service as a punishment.",
+        "category": "General",
+        "keywords": "history, origin, introduction, ipc replacement, purpose"
+    },
+    {
+        "id": "bns_date",
+        "question": "When did BNS come into effect?",
+        "answer": "The Bharatiya Nyaya Sanhita (BNS) officially came into effect on July 1, 2024, replacing the Indian Penal Code (IPC).",
+        "category": "General",
+        "keywords": "date, commencement, enactment, implementation, effective date"
+    },
+    {
+        "id": "bns_punishments",
+        "question": "What types of punishments exist under BNS?",
+        "answer": "Under Section 4 of the BNS, there are six types of punishments: (1) Death, (2) Imprisonment for Life, (3) Imprisonment (Rigorous or Simple), (4) Forfeiture of Property, (5) Fine, and (6) Community Service (a new addition for minor offences).",
+        "category": "Punishments",
+        "keywords": "types of punishment, community service, death penalty, life imprisonment"
+    },
+    {
+        "id": "bns_features",
+        "question": "What are the main features of BNS?",
+        "answer": "Key features include: (1) Modernized definitions of offences, (2) Introduction of 'Community Service' for petty crimes, (3) Striking down of 'Sedition' and replacing it with 'Acts endangering sovereignty', (4) New chapters on Organized Crime and Terrorism, and (5) Enhanced focus on crimes against women and children.",
+        "category": "General",
+        "keywords": "features, changes, highlights, improvements"
+    },
+    {
+        "id": "bns_trial_process",
+        "question": "How does the criminal trial process work under BNS/BNSS?",
+        "answer": "The process begins with the registration of an FIR, followed by a police investigation and filing of a charge-sheet. The court then takes cognizance, frames charges, conducts a trial (examination of witnesses and evidence), and finally delivers a verdict of conviction or acquittal.",
+        "category": "Procedural",
+        "keywords": "trial, fir, process, investigation, court stage"
+    },
+    {
+        "id": "bns_ipc_diff",
+        "question": "What is the difference between BNS and IPC?",
+        "answer": "BNS simplifies the structure by reducing the number of sections from 511 (IPC) to 358. It removes redundant colonial provisions, updates terminology for the digital age, and introduces specifically defined offences for terrorism and organized crime which were previously handled under special laws.",
+        "category": "General",
+        "keywords": "ipc vs bns, difference, changes, number of sections, how many"
+    },
+    {
+        "id": "bns_section_count",
+        "question": "How many chapters and sections are in BNS?",
+        "answer": "The Bharatiya Nyaya Sanhita (BNS) consists of 20 Chapters and 358 Sections. This is a significant reduction from the 511 sections in the old IPC, achieved by merging redundant provisions.",
+        "category": "General",
+        "keywords": "total sections, total chapters, number of sections, count"
+    },
+    {
+        "id": "bns_rights",
+        "question": "What are the rights of the accused under BNS?",
+        "answer": "Rights include the right to remain silent, right to a legal practitioner of choice, right to be informed of the grounds of arrest, and protection against double jeopardy and self-incrimination, as guaranteed by the Constitution and BNSS/BNS.",
+        "category": "Procedural",
+        "keywords": "accused rights, legal aid, arrest grounds, lawyer"
+    },
+    {
+        "id": "bns_bail",
+        "question": "What is bail in criminal cases?",
+        "answer": "Bail is a set of pre-trial restrictions imposed on a suspect which ensures that they can be released from jail pending trial. In bailable offences, bail is a matter of right. In non-bailable offences, it is at the discretion of the court.",
+        "category": "Procedural",
+        "keywords": "bail, bond, release, jail, bailable"
+    },
+    {
+        "id": "bns_women_protection",
+        "question": "How does BNS protect women?",
+        "answer": "BNS introduces a new chapter 'Of Offences against Women and Children'. It includes specific sections for sexual harassment (Sec 73-77), stalking (Sec 78), and outraging modesty. It also mandates more stringent trials and introduces life imprisonment for gang rape of minors.",
+        "category": "Protections",
+        "keywords": "women safety, children protection, sexual harassment, rape punishment"
+    },
+    {
+        "id": "bns_evidence",
+        "question": "What evidence is required in BNS cases?",
+        "answer": "Evidence includes direct testimony, documentary evidence, and increasingly, forensic and electronic/digital records as per the Bharatiya Sakshya Adhiniyam (BSA). Verification of digital signatures and electronic logs is now critical.",
+        "category": "Evidence",
+        "keywords": "proof, evidence, digital record, forensics, testimony"
+    }
+]

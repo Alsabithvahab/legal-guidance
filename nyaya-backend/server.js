@@ -33,7 +33,7 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
     console.log(`🚀 NyayaAI Server running on http://localhost:${PORT}`);
     console.log(`📦 Database: Supabase (${process.env.SUPABASE_URL ? '✅ Connected' : '❌ URL missing'})`);
-    console.log(`🤖 Gemini AI: ${process.env.GEMINI_API_KEY ? '✅ Key set' : '❌ Key missing'}`);
+    console.log(`🤖 AI Service: Placeholder mode (Ready for custom model)`);
 });
 
 module.exports = app;

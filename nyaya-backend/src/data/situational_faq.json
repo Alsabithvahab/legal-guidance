@@ -1,0 +1,44 @@
+[
+    {
+        "id": "sit_theft",
+        "question": "What to do if someone stole my property (Phone/Wallet/Vehicle)?",
+        "answer": "1. **Immediate Action**: Block your SIM card and bank cards if a phone or wallet was stolen. \n2. **File an FIR**: Visit the nearest police station or use the state's online FIR portal. Under BNSS Sec 173, you can file a 'Zero FIR' anywhere. \n3. **Evidence**: Keep your IMEI number (for phones), purchase bill, or vehicle registration papers ready. \n4. **Legal Note**: This is covered under BNS Section 303 (Theft). Punishment can include up to 3 years imprisonment or fine.",
+        "category": "Situational",
+        "keywords": "stole, stolen, theft, phone, wallet, bike, car, purse"
+    },
+    {
+        "id": "sit_fraud",
+        "question": "What to do if someone cheated me online or in a financial fraud?",
+        "answer": "1. **Cyber Crime Portal**: Immediately report the fraud at [cybercrime.gov.in](https://cybercrime.gov.in) or call the helpline number 1930. \n2. **Bank Notification**: Inform your bank within 3 days to limit your liability as per RBI guidelines. \n3. **Evidence**: Save screenshots of chats, transaction IDs, and website URLs. \n4. **Legal Note**: This is covered under BNS Section 318 (Cheating).",
+        "category": "Situational",
+        "keywords": "cheated, fraud, online, hacked, scam, money, banking, phishing"
+    },
+    {
+        "id": "sit_assault",
+        "question": "What to do if someone attacked or assaulted me?",
+        "answer": "1. **Safety First**: Move to a safe location and call the police (112 or 100). \n2. **Medical Evidence**: Go to a government hospital for a Medical Legal Case (MLC) report. This is critical evidence. \n3. **File FIR**: Report the incident under BNSS. Police are mandated to register cases of physical hurt. \n4. **Legal Note**: Assault is covered under BNS Section 115 (Voluntary Hurt) or Section 124 (Grievous Hurt).",
+        "category": "Situational",
+        "keywords": "attacked, assault, beaten, hit, fighting, injury, punch"
+    },
+    {
+        "id": "sit_harassment",
+        "question": "What to do if someone is harassing or stalking me?",
+        "answer": "1. **Preserve Evidence**: Save all messages, call logs, or recordings. Do not delete them. \n2. **Women's Helpline**: You can call 1091 (Women Helpline) for immediate assistance. \n3. **File Complaint**: You can report harassment or stalking to the Women's Help Desk at any police station. \n4. **Legal Note**: Stalking is a specific offence under BNS Section 78. Repeated harassment can lead to rigorous imprisonment.",
+        "category": "Situational",
+        "keywords": "harassing, stalk, catcalling, teasing, workplace, stalking, teasing"
+    },
+    {
+        "id": "sit_threat",
+        "question": "What to do if someone is threatening me?",
+        "answer": "1. **Record the Threat**: If possible, record the phone call or save the threatening message/email. \n2. **Police Intimation**: Inform the police about the specific danger to your life or property. \n3. **Legal Note**: This is 'Criminal Intimidation' under BNS Section 351. If it's done through anonymous communication (phone/message), it can carry heavier penalties.",
+        "category": "Situational",
+        "keywords": "threatened, threatening, threat, kill, kidnap, scare"
+    },
+    {
+        "id": "sit_labour",
+        "question": "What to do if my employer has not paid my salary/wages?",
+        "answer": "1. **Legal Notice**: Send a formal legal notice to your employer through an advocate demanding the unpaid dues within a set timeframe. \n2. **Labour Commissioner**: File a complaint with the regional Labour Commissioner. They can mediate and order payment of wages under the Payment of Wages Act. \n3. **Civil Suit**: You can file a 'Summary Suit' under Order 37 of the CPC in a civil court for recovery of money. \n4. **MSME Samadhaan**: If you work for an MSME, you can file a case on the MSME Samadhaan portal for delayed payments.",
+        "category": "Situational",
+        "keywords": "salary, wages, employer, boss, unpaid, payment, labour, job, work"
+    }
+]

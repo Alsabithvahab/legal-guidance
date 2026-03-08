@@ -1,0 +1,65 @@
+[
+    {
+        "id": "bsa_intro",
+        "question": "What is Bharatiya Sakshya Adhiniyam (BSA)?",
+        "answer": "The Bharatiya Sakshya Adhiniyam (BSA), 2023 replaced the Indian Evidence Act of 1872. It is the law that governs the admissibility, weight, and relevancy of evidence in Indian courts. The primary goal was to modernize the law for the digital age, treating electronic records on par with physical documents.",
+        "category": "General",
+        "keywords": "history, evidence act replacement, purpose, 2023"
+    },
+    {
+        "id": "bsa_evidence_types",
+        "question": "What are the types of evidence under BSA?",
+        "answer": "BSA classifies evidence into: (1) Oral Evidence (statements made by witnesses), (2) Documentary Evidence (including electronic/digital records), (3) Primary Evidence (the original document itself), and (4) Secondary Evidence (certified copies, oral accounts of contents, etc.).",
+        "category": "Evidence Types",
+        "keywords": "oral, documentary, primary, secondary, classification"
+    },
+    {
+        "id": "bsa_digital_evidence",
+        "question": "How are WhatsApp messages and emails used as evidence?",
+        "answer": "WhatsApp messages, emails, and other digital records are fully admissible as 'Documentary Evidence' under BSA. To be admissible, they often require a certificate (under Section 63 of BSA, formerly 65B of IEA) to verify their authenticity and that the device used was in proper working order.",
+        "category": "Digital Evidence",
+        "keywords": "whatsapp, email, cctv, digital signature, electronic record, certificate"
+    },
+    {
+        "id": "bsa_primary_secondary",
+        "question": "What is the difference between primary and secondary evidence?",
+        "answer": "Primary evidence (Section 57) refers to the original document or electronic record produced for inspection. Secondary evidence (Section 58) includes certified copies, copies made by mechanical processes, and oral accounts, which are admissible only when the original cannot be produced (e.g., if it's lost or in possession of the opponent).",
+        "category": "Evidence Types",
+        "keywords": "original, copy, certified copy, section 57, section 58"
+    },
+    {
+        "id": "bsa_witness_exam",
+        "question": "How are witnesses examined in court under BSA?",
+        "answer": "The examination follows three stages: (1) Examination-in-chief (by the party who called the witness), (2) Cross-examination (by the adverse party), and (3) Re-examination (by the calling party to clarify points from cross-exam). BSA also allows for examination via video conferencing.",
+        "category": "Witnesses",
+        "keywords": "cross examination, re examination, chief examination, testimony"
+    },
+    {
+        "id": "bsa_burden_proof",
+        "question": "What is the burden of proof in criminal cases?",
+        "answer": "As a general rule, the burden of proving that the accused is guilty lies on the prosecution. The standard of proof required is 'beyond reasonable doubt'. However, for certain facts especially within the knowledge of the accused, the burden may shift (Section 104-106).",
+        "category": "Burden of Proof",
+        "keywords": "guilt, prosecution, section 104, reasonable doubt, proof"
+    },
+    {
+        "id": "bsa_confession",
+        "question": "Is a confession to police valid evidence under BSA?",
+        "answer": "Generally, a confession made to a police officer is not admissible (Section 23). However, if any fact is discovered in consequence of information received from the accused, that specific part of the info is admissible (Section 23(2)). Confessions before a Magistrate are fully valid.",
+        "category": "Admission/Confession",
+        "keywords": "police confession, magistrate, admission, discovery, section 23"
+    },
+    {
+        "id": "bsa_expert_witness",
+        "question": "Role of expert witnesses and forensics?",
+        "answer": "When the court needs an opinion on points of foreign law, science, art, or handwriting/fingerprint identification, it can call for 'Expert Opinions' (Section 39). Under the new framework, forensic evidence is mandatory for crimes punished by 7+ years.",
+        "category": "Evidence Types",
+        "keywords": "forensics, handwriting, science, opinion, expert"
+    },
+    {
+        "id": "bsa_commencement",
+        "question": "When did BSA come into effect?",
+        "answer": "The Bharatiya Sakshya Adhiniyam (BSA) came into effect on July 1, 2024, along with the BNS and BNSS.",
+        "category": "General",
+        "keywords": "date, implementation, 2024, evidence act"
+    }
+]

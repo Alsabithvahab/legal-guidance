@@ -1,5 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { MapPin, Phone, Clock, Scale, Users, Gavel, Shield, PenTool, Search, LocateFixed, AlertCircle, Loader } from 'lucide-react';
 import MapWrapper from './MapWrapper';
 
@@ -296,13 +297,28 @@ export default function NearbyPage() {
     };
 
     return (
-        <div style={{ paddingTop: '64px', minHeight: '100vh', padding: '84px 24px 40px' }}>
+        <div style={{ minHeight: '100vh', padding: '24px 24px 40px', position: 'relative' }}>
             <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
 
-                <div style={{ marginBottom: '28px' }}>
-                    <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#F1E8D8', marginBottom: '8px' }}>Find Legal Help Nearby</h1>
-                    <p style={{ color: '#9E9689' }}>Locate police stations, courts, lawyers, legal aid, and notary services in a 10km radius.</p>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '28px' }}>
+                    <div>
+                        <h1 style={{ fontSize: '1.8rem', fontWeight: '800', color: '#F1E8D8', marginBottom: '8px' }}>Find Legal Help Nearby</h1>
+                        <p style={{ color: '#9E9689' }}>Locate police stations, courts, lawyers, legal aid, and notary services in a 10km radius.</p>
+                    </div>
+                    <Link href="/chat" style={{
+                        display: 'flex', alignItems: 'center', justifyContent: 'center',
+                        width: '36px', height: '36px', borderRadius: '50%',
+                        background: 'rgba(255,255,255,0.05)', color: '#9E9689',
+                        textDecoration: 'none', border: '1px solid rgba(255,255,255,0.1)',
+                        transition: 'all 0.2s ease', flexShrink: 0
+                    }} className="exit-btn" title="Back to Chat">
+                        <span style={{ fontSize: '1.2rem', fontWeight: 'bold' }}>✕</span>
+                    </Link>
                 </div>
+
+                <style>{`
+                    .exit-btn:hover { background: rgba(239,68,68,0.1) !important; color: #fca5a5 !important; border-color: rgba(239,68,68,0.3) !important; transform: rotate(90deg); }
+                `}</style>
 
                 {/* Location card */}
                 <div className="glass-card" style={{ padding: '24px', marginBottom: '20px' }}>

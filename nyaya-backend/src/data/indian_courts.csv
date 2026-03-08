@@ -1,0 +1,27 @@
+court_id,type,court_name,state,city
+1,Supreme Court,Supreme Court of India,Delhi,New Delhi
+2,High Court,Allahabad High Court,Uttar Pradesh,Prayagraj
+3,High Court,Andhra Pradesh High Court,Andhra Pradesh,Amaravati
+4,High Court,Bombay High Court,Maharashtra,Mumbai
+5,High Court,Calcutta High Court,West Bengal,Kolkata
+6,High Court,Chhattisgarh High Court,Chhattisgarh,Bilaspur
+7,High Court,Delhi High Court,Delhi,New Delhi
+8,High Court,Gauhati High Court,Assam,Guwahati
+9,High Court,Gujarat High Court,Gujarat,Ahmedabad
+10,High Court,Himachal Pradesh High Court,Himachal Pradesh,Shimla
+11,High Court,Jammu & Kashmir and Ladakh High Court,Jammu and Kashmir,Srinagar/Jammu
+12,High Court,Jharkhand High Court,Jharkhand,Ranchi
+13,High Court,Karnataka High Court,Karnataka,Bengaluru
+14,High Court,Kerala High Court,Kerala,Kochi
+15,High Court,Madhya Pradesh High Court,Madhya Pradesh,Jabalpur
+16,High Court,Madras High Court,Tamil Nadu,Chennai
+17,High Court,Manipur High Court,Manipur,Imphal
+18,High Court,Meghalaya High Court,Meghalaya,Shillong
+19,High Court,Orissa High Court,Odisha,Cuttack
+20,High Court,Patna High Court,Bihar,Patna
+21,High Court,Punjab and Haryana High Court,Punjab/Haryana,Chandigarh
+22,High Court,Rajasthan High Court,Rajasthan,Jodhpur
+23,High Court,Sikkim High Court,Sikkim,Gangtok
+24,High Court,Telangana High Court,Telangana,Hyderabad
+25,High Court,Tripura High Court,Tripura,Agartala
+26,High Court,Uttarakhand High Court,Uttarakhand,Nainital

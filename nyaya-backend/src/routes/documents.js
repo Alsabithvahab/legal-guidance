@@ -3,7 +3,8 @@ const router = express.Router();
 const multer = require('multer');
 const authMiddleware = require('../middleware/auth');
 const supabase = require('../services/supabaseClient');
-const { analyzeDocument, askAboutDocument, extractTextFromImage } = require('../services/geminiService');
+const { analyzeDocument, askAboutDocument, extractTextFromImage } = require('../services/aiService');
+const { generateHash, anchorHash } = require('../services/blockchainService');
 const pdfParse = require('pdf-parse');
 
 // Use memory storage — we'll upload buffer directly to Supabase Storage
@@ -36,6 +37,10 @@ router.post('/upload', authMiddleware, upload.single('document'), async (req, re
             extractedText = 'Could not extract text from this file.';
         }
 
+        // 1b. Generate Blockchain Hash and Anchor
+        const docHash = generateHash(req.file.buffer);
+        const txHash = await anchorHash(docHash);
+
         // 2. Upload PDF to Supabase Storage
         const storageKey = `${userId}/${Date.now()}-${req.file.originalname.replace(/[^a-zA-Z0-9._-]/g, '_')}`;
         const { error: storageErr } = await supabase.storage
@@ -50,7 +55,7 @@ router.post('/upload', authMiddleware, upload.single('document'), async (req, re
             // Continue even if storage fails — we still have the text
         }
 
-        // 3. Analyze with Gemini AI
+        // 3. Analyze with AI
         const analysis = await analyzeDocument(extractedText, req.file.originalname);
 
         // 4. Save metadata to Supabase DB
@@ -68,7 +73,9 @@ router.post('/upload', authMiddleware, upload.single('document'), async (req, re
                 rights: analysis.rights || [],
                 suggested_steps: analysis.suggestedSteps || [],
                 key_dates: analysis.keyDates || [],
-                parties_involved: analysis.partiesInvolved || []
+                parties_involved: analysis.partiesInvolved || [],
+                blockchain_hash: docHash,
+                blockchain_tx: txHash
             })
             .select()
             .single();
@@ -84,6 +91,8 @@ router.post('/upload', authMiddleware, upload.single('document'), async (req, re
             obligations: doc.obligations,
             rights: doc.rights,
             suggestedSteps: doc.suggested_steps,
+            blockchainHash: doc.blockchain_hash,
+            blockchainTx: doc.blockchain_tx,
             createdAt: doc.created_at
         });
     } catch (err) {
@@ -127,6 +136,8 @@ router.get('/:id', authMiddleware, async (req, res) => {
             rights: data.rights,
             suggestedSteps: data.suggested_steps,
             extractedText: data.extracted_text,
+            blockchainHash: data.blockchain_hash,
+            blockchainTx: data.blockchain_tx,
             createdAt: data.created_at
         });
     } catch (err) {

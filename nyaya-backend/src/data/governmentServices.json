@@ -1,0 +1,479 @@
+{
+    "central": [
+        {
+            "id": "ecourts",
+            "name": "e-Courts Services",
+            "description": "Check case status, court orders, cause lists, and case details across all Indian courts — District, High Court, and Supreme Court.",
+            "website": "https://ecourts.gov.in",
+            "category": "Legal",
+            "features": [
+                "Case status tracking",
+                "Court orders & judgments",
+                "Cause list search",
+                "Filing date lookup"
+            ]
+        },
+        {
+            "id": "nalsa",
+            "name": "NALSA — Free Legal Aid",
+            "description": "National Legal Services Authority provides free legal aid to eligible citizens including women, SC/ST, disabled persons, and those below the poverty line.",
+            "website": "https://nalsa.gov.in",
+            "category": "Legal",
+            "features": [
+                "Free legal representation",
+                "Lok Adalat services",
+                "Legal awareness camps",
+                "Victim compensation"
+            ]
+        },
+        {
+            "id": "cybercrime",
+            "name": "Cyber Crime Reporting Portal",
+            "description": "Report online fraud, cyber bullying, identity theft, social media crimes, and financial fraud through this national portal.",
+            "website": "https://cybercrime.gov.in",
+            "category": "Legal",
+            "features": [
+                "Online FIR filing",
+                "Fraud reporting",
+                "Women/child safety complaints",
+                "Track complaint status"
+            ]
+        },
+        {
+            "id": "consumer",
+            "name": "National Consumer Helpline",
+            "description": "File consumer complaints, seek redressal for defective products or deficient services. Call 1800-11-4000 (toll free).",
+            "website": "https://consumerhelpline.gov.in",
+            "category": "Consumer",
+            "features": [
+                "Online complaint filing",
+                "Toll-free helpline",
+                "Grievance tracking",
+                "Mediation services"
+            ]
+        },
+        {
+            "id": "rti",
+            "name": "RTI Online Portal",
+            "description": "File Right to Information applications online to any central government department and track responses.",
+            "website": "https://rtionline.gov.in",
+            "category": "Legal",
+            "features": [
+                "Online RTI application",
+                "First appeal filing",
+                "Status tracking",
+                "Fee payment"
+            ]
+        },
+        {
+            "id": "uidai",
+            "name": "Aadhaar Services (UIDAI)",
+            "description": "Manage your Aadhaar card, update personal details, download e-Aadhaar, and verify Aadhaar status online.",
+            "website": "https://uidai.gov.in",
+            "category": "Identity",
+            "features": [
+                "Aadhaar update",
+                "Download e-Aadhaar",
+                "Aadhaar verification",
+                "Biometric lock/unlock"
+            ]
+        },
+        {
+            "id": "passport",
+            "name": "Passport Seva",
+            "description": "Apply for a fresh passport, reissue of passport, track application status, and services for international travel or study abroad.",
+            "website": "https://www.passportindia.gov.in",
+            "category": "Documents",
+            "features": [
+                "Online application",
+                "Appointment booking",
+                "Status tracking",
+                "Document advisor"
+            ]
+        },
+        {
+            "id": "income-tax",
+            "name": "Income Tax Department (e-Filing)",
+            "description": "File Income Tax Returns (ITR), check refund status, apply for PAN, and link Aadhaar with PAN.",
+            "website": "https://www.incometax.gov.in",
+            "category": "Finance",
+            "features": [
+                "e-Filing of ITR",
+                "Check refund status",
+                "PAN application/update",
+                "Aadhaar-PAN linking"
+            ]
+        },
+        {
+            "id": "nvsp",
+            "name": "National Voters' Service Portal (NVSP)",
+            "description": "Apply for a new Voter ID (Form 6), update details, track application status, and find your polling station.",
+            "website": "https://www.nvsp.in",
+            "category": "Identity",
+            "features": [
+                "New Voter ID application",
+                "EPIC update",
+                "Voter list search",
+                "Booth details"
+            ]
+        },
+        {
+            "id": "digilocker",
+            "name": "DigiLocker",
+            "description": "A secure cloud-based platform for storage, sharing, and verification of documents and certificates like driving licenses, marksheets, etc.",
+            "website": "https://digilocker.gov.in",
+            "category": "Documents",
+            "features": [
+                "Electronic documents",
+                "Aadhaar linked storage",
+                "Self-attainment",
+                "Issuer verification"
+            ]
+        },
+        {
+            "id": "parivahan",
+            "name": "Parivahan Sewa (Sarathi & Vahan)",
+            "description": "Apply for a Driving License (DL), Learner License, Vehicle Registration (RC), and pay road taxes online.",
+            "website": "https://parivahan.gov.in",
+            "category": "Documents",
+            "features": [
+                "Driving License application",
+                "Vehicle registration",
+                "e-Challan payment",
+                "Permit services"
+            ]
+        },
+        {
+            "id": "epfo",
+            "name": "EPFO — Employees' Provident Fund",
+            "description": "Manage your Provident Fund (PF), check UAN status, withdraw PF, and manage pensions for employees.",
+            "website": "https://www.epfindia.gov.in",
+            "category": "Finance",
+            "features": [
+                "PF balance check",
+                "EPF withdrawal",
+                "UAN activation",
+                "Pension services"
+            ]
+        },
+        {
+            "id": "pmjay",
+            "name": "Ayushman Bharat (PM-JAY)",
+            "description": "The national health insurance scheme providing health cover for secondary and tertiary care hospitalization to poor and vulnerable families.",
+            "website": "https://dashboard.pmjay.gov.in",
+            "category": "Health",
+            "features": [
+                "Health card application",
+                "Hospital search",
+                "Treatment coverage",
+                "Claim tracking"
+            ]
+        },
+        {
+            "id": "gst",
+            "name": "GST Portal",
+            "description": "The official portal for Goods and Services Tax (GST) registration, return filing, and payment of taxes for businesses.",
+            "website": "https://www.gst.gov.in",
+            "category": "Finance",
+            "features": [
+                "GST registration",
+                "Tax return filing",
+                "GST refund",
+                "Invoice matching"
+            ]
+        },
+        {
+            "id": "jeevanpramaan",
+            "name": "Jeevan Pramaan",
+            "description": "A biometric-enabled digital service for pensioners to generate Digital Life Certificates (DLC) for hassle-free pension processing.",
+            "website": "https://jeevanpramaan.gov.in",
+            "category": "Identity",
+            "features": [
+                "Digital Life Certificate",
+                "Biometric authentication",
+                "Hassle-free pension",
+                "Online DLC submission"
+            ]
+        },
+        {
+            "id": "cpgrams",
+            "name": "CPGRAMS — Public Grievances",
+            "description": "The Centralized Public Grievance Redress And Monitoring System for filing complaints against any central or state government department.",
+            "website": "https://pgportal.gov.in",
+            "category": "Grievance",
+            "features": [
+                "File grievance",
+                "Track grievance status",
+                "Appeal process",
+                "Reminder/Clarification"
+            ]
+        },
+        {
+            "id": "nsp",
+            "name": "National Scholarship Portal (NSP)",
+            "description": "A one-stop solution for various scholarship schemes offered by Central and State governments to students.",
+            "website": "https://scholarships.gov.in",
+            "category": "Education",
+            "features": [
+                "Fresh application",
+                "Renewal of scholarship",
+                "Scheme eligibility check",
+                "Scholarship tracking"
+            ]
+        },
+        {
+            "id": "pmkisan",
+            "name": "PM-KISAN Samman Nidhi",
+            "description": "An initiative providing financial assistance to all landholding farmer families across the country.",
+            "website": "https://pmkisan.gov.in",
+            "category": "Agriculture",
+            "features": [
+                "New farmer registration",
+                "Beneficiary status check",
+                "Edit Aadhaar details",
+                "e-Shram card download",
+                "Update profile",
+                "Social security benefits"
+            ]
+        },
+        {
+            "id": "ncs",
+            "name": "National Career Service (NCS)",
+            "description": "A government portal providing employment-related services like job matching, career counseling, and assistance for those who lost their job or are unemployed.",
+            "website": "https://www.ncs.gov.in",
+            "category": "Employment",
+            "features": [
+                "Job seeker registration",
+                "Find jobs",
+                "Career counseling",
+                "Skill provider list"
+            ]
+        },
+        {
+            "id": "umang",
+            "name": "UMANG — Super App",
+            "description": "Unified Mobile Application for New-age Governance provides a single platform to access 1,200+ central and state government services.",
+            "website": "https://web.umang.gov.in",
+            "category": "General",
+            "features": [
+                "Multi-lingual support",
+                "Single login for all services",
+                "Aadhaar integration",
+                "DigiLocker integration"
+            ]
+        },
+        {
+            "id": "irctc",
+            "name": "IRCTC — Indian Railways",
+            "description": "The official portal for online train ticket booking, PNR status checking, and catering services in Indian Railways.",
+            "website": "https://www.irctc.co.in",
+            "category": "Travel",
+            "features": [
+                "Ticket booking",
+                "PNR status",
+                "Train schedule",
+                "Seat availability"
+            ]
+        },
+        {
+            "id": "indiapost",
+            "name": "India Post Services",
+            "description": "Department of Posts provides postal services, tracking, and post office savings schemes across India.",
+            "website": "https://www.indiapost.gov.in",
+            "category": "Logistics",
+            "features": [
+                "Consignment tracking",
+                "Post office search",
+                "Postage calculator",
+                "Savings schemes"
+            ]
+        },
+        {
+            "id": "mygov",
+            "name": "MyGov Helpdesk",
+            "description": "A citizen engagement platform to participate in governance, share ideas, and access helpdesk for major government initiatives.",
+            "website": "https://www.mygov.in",
+            "category": "General",
+            "features": [
+                "Polls & Surveys",
+                "Discussion forums",
+                "Creative tasks",
+                "Campaign participation"
+            ]
+        }
+    ],
+    "states": [
+        {
+            "state": "Andhra Pradesh",
+            "code": "AP",
+            "services": [
+                {
+                    "name": "AP State Legal Services Authority",
+                    "website": "https://apslsa.ap.gov.in",
+                    "description": "Free legal aid and Lok Adalat services"
+                },
+                {
+                    "name": "AP Police Citizen Portal",
+                    "website": "https://www.appolice.gov.in",
+                    "description": "FIR status, complaints, and vehicle info"
+                },
+                {
+                    "name": "Meebhoomi",
+                    "website": "https://meebhoomi.ap.gov.in",
+                    "description": "Land records and Adangal/ROR services"
+                }
+            ]
+        },
+        {
+            "state": "Delhi",
+            "code": "DL",
+            "services": [
+                {
+                    "name": "Delhi State Legal Services Authority",
+                    "website": "https://dslsa.org",
+                    "description": "Free legal aid and Lok Adalat"
+                },
+                {
+                    "name": "Delhi Police",
+                    "website": "https://delhipolice.gov.in",
+                    "description": "Online FIR, complaints, tenancy verification"
+                },
+                {
+                    "name": "e-District Delhi",
+                    "website": "https://edistrict.delhigovt.nic.in",
+                    "description": "Certificates (Caste, Income, Domicile), Marriage registration"
+                }
+            ]
+        },
+        {
+            "state": "Maharashtra",
+            "code": "MH",
+            "services": [
+                {
+                    "name": "Maharashtra State Legal Services Authority",
+                    "website": "https://legalservices.maharashtra.gov.in",
+                    "description": "Free legal assistance and Lok Adalats"
+                },
+                {
+                    "name": "Aaple Sarkar",
+                    "website": "https://aaplesarkar.mahaonline.gov.in",
+                    "description": "Integrated citizen services portal for Maharashtra"
+                },
+                {
+                    "name": "Maharashtra Police",
+                    "website": "https://www.mahapolice.gov.in",
+                    "description": "Online complaints and citizen services"
+                },
+                {
+                    "name": "Mahabhulekh",
+                    "website": "https://bhulekh.mahabhumi.gov.in",
+                    "description": "Land records (7/12 extract) for Maharashtra"
+                }
+            ]
+        },
+        {
+            "state": "Karnataka",
+            "code": "KA",
+            "services": [
+                {
+                    "name": "Karnataka State Legal Services Authority",
+                    "website": "https://kslsa.kar.nic.in",
+                    "description": "Legal aid services in Karnataka"
+                },
+                {
+                    "name": "Seva Sindhu",
+                    "website": "https://sevasindhu.karnataka.gov.in",
+                    "description": "One-stop portal for all Karnataka government services"
+                },
+                {
+                    "name": "Karnataka Police",
+                    "website": "https://ksp.karnataka.gov.in",
+                    "description": "Citizen services and FIR status"
+                },
+                {
+                    "name": "Bhoomi",
+                    "website": "https://www.landrecords.karnataka.gov.in",
+                    "description": "Online access to land records in Karnataka"
+                }
+            ]
+        },
+        {
+            "state": "Tamil Nadu",
+            "code": "TN",
+            "services": [
+                {
+                    "name": "Tamil Nadu State Legal Services Authority",
+                    "website": "https://tnslsa.tn.gov.in",
+                    "description": "Free legal aid for Tamil Nadu citizens"
+                },
+                {
+                    "name": "e-Sevai Portal",
+                    "website": "https://www.tnesevai.tn.gov.in",
+                    "description": "Online citizen services for Tamil Nadu"
+                },
+                {
+                    "name": "Tamil Nadu Police",
+                    "website": "https://www.eservices.tnpolice.gov.in",
+                    "description": "Online complaints and FIR viewing"
+                },
+                {
+                    "name": "Patta Chitta",
+                    "website": "https://eservices.tn.gov.in",
+                    "description": "View land records and Patta copies"
+                }
+            ]
+        },
+        {
+            "state": "Uttar Pradesh",
+            "code": "UP",
+            "services": [
+                {
+                    "name": "UP State Legal Services Authority",
+                    "website": "http://upslsa.up.gov.in",
+                    "description": "Free legal aid and advisory"
+                },
+                {
+                    "name": "e-District UP",
+                    "website": "https://edistrict.up.gov.in",
+                    "description": "Birth, death, income, and caste certificates"
+                },
+                {
+                    "name": "UP Police (UPCOP)",
+                    "website": "https://uppolice.gov.in",
+                    "description": "Online FIR, character certificate, and complaints"
+                },
+                {
+                    "name": "Bhulekh UP",
+                    "website": "https://upbhulekh.gov.in",
+                    "description": "Official portal for land records in Uttar Pradesh"
+                }
+            ]
+        },
+        {
+            "state": "West Bengal",
+            "code": "WB",
+            "services": [
+                {
+                    "name": "West Bengal State Legal Services Authority",
+                    "website": "http://www.slsawb.gov.in",
+                    "description": "Legal aid services in West Bengal"
+                },
+                {
+                    "name": "e-District West Bengal",
+                    "website": "https://edistrict.wb.gov.in",
+                    "description": "Citizen services and certificate issuance"
+                },
+                {
+                    "name": "West Bengal Police",
+                    "website": "https://westbengalpolice.gov.in",
+                    "description": "Online services and FIR tracking"
+                },
+                {
+                    "name": "Banglarbhumi",
+                    "website": "https://banglarbhumi.gov.in",
+                    "description": "Land and land reforms services in West Bengal"
+                }
+            ]
+        }
+    ]
+}

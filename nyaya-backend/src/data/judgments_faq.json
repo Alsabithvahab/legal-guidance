@@ -1,0 +1,79 @@
+[
+    {
+        "id": "court_judgment_def",
+        "question": "What is a court judgment and how does it differ from an order?",
+        "answer": "A **judgment** is the final decision of a court on the rights and liabilities of the parties involved in a case. It contains the facts, evidence, and the legal reasoning behind the decision. An **order**, on the other hand, is a direction or command from the court that is not a judgment, such as an interim order for bail, stay, or injunction. While all judgments lead to a decree, not all orders are appealable.",
+        "category": "General",
+        "keywords": "judgment vs order, definition, ruling, decree, decision"
+    },
+    {
+        "id": "court_case_status",
+        "question": "How can I check my court case status or next hearing date?",
+        "answer": "1. **eCourts Portal**: Visit the [eCourts website](https://ecourts.gov.in) or use the eCourts Services mobile app. \n2. **Search Methods**: You can search by CNR (Case Number Record), Party Name, Case Number, Filing Number, FIR Number, or Advocate Name. \n3. **District & High Courts**: Most District and High Courts have their local portals where you can find 'Daily Orders' and 'Judgments'.",
+        "category": "Search",
+        "keywords": "case status, hearing date, ecourts, track case, cnr number"
+    },
+    {
+        "id": "court_judgment_download",
+        "question": "How to download or get a certified copy of a court judgment?",
+        "answer": "1. **Online**: Visit the official High Court or Supreme Court website and search the 'Judgment/Daily Order' section. \n2. **Certified Copy**: If you need an official copy for legal purposes, you must apply to the court registry where the case was decided, pay the required fee, and provide the case details. \n3. **e-Courts App**: Many judgments are now digitally available on the eCourts app immediately after they are delivered.",
+        "category": "Search",
+        "keywords": "download judgment, certified copy, print order, search judgment"
+    },
+    {
+        "id": "court_appeal_process",
+        "question": "How can a court judgment be appealed?",
+        "answer": "If a party is dissatisfied with a judgment, they can file an **Appeal** in a higher court (e.g., District Court to High Court, High Court to Supreme Court). Other remedies include: \n1. **Review Petition**: Filed in the same court to correct an 'error apparent on the face of the record'. \n2. **Curative Petition**: The final remedy in the Supreme Court after a review petition is dismissed, to prevent abuse of the court's process.",
+        "category": "Appeals",
+        "keywords": "appeal, review petition, curative petition, challenge judgment"
+    },
+    {
+        "id": "court_acquittal_conviction",
+        "question": "What is the difference between acquittal and conviction?",
+        "answer": "**Conviction** means the court has found the accused guilty of the offence beyond reasonable doubt. **Acquittal** means the court has found the accused 'Not Guilty', either because the evidence was insufficient or because the prosecution failed to prove the case. An acquittal does not necessarily mean the person is innocent, but that the legal burden of proof was not met.",
+        "category": "Analysis",
+        "keywords": "acquittal, conviction, guilty, not guilty, reasoning"
+    },
+    {
+        "id": "court_legal_reasoning",
+        "question": "How do judges use legal reasoning in a judgment?",
+        "answer": "Judges follow a process called **Ratio Decidendi** (the reason for the decision). They analyze the facts, apply relevant statutes (like BNS or BNSS), and follow **Precedents** (decisions in similar earlier cases). Elements that are mentioned but not central to the decision are called **Obiter Dicta**, which may have persuasive value but are not legally binding.",
+        "category": "Analysis",
+        "keywords": "legal reasoning, ratio decidendi, obiter dicta, precedent"
+    },
+    {
+        "id": "court_challenge_hc_sc",
+        "question": "How to challenge a High Court or Supreme Court judgment?",
+        "answer": "1. **High Court Judgment**: Can be challenged via a **Special Leave Petition (SLP)** in the Supreme Court under Article 136 of the Constitution. \n2. **Supreme Court Judgment**: Is generally final, but a **Review Petition** can be filed within 30 days. If that fails, a **Curative Petition** is the absolute last resort.",
+        "category": "Appeals",
+        "keywords": "challenge high court, challenge supreme court, slp, special leave petition"
+    },
+    {
+        "id": "landmark_kesavananda",
+        "question": "What was the landmark judgment in Kesavananda Bharati?",
+        "answer": "The **Kesavananda Bharati v. State of Kerala (1973)** case is famous for establishing the **'Basic Structure Doctrine'**. The Supreme Court ruled that while Parliament has the power to amend the Constitution, it cannot change its basic structure (e.g., democracy, secularism, rule of law, separation of powers).",
+        "category": "Landmark Cases",
+        "keywords": "kesavananda bharati, basic structure, constitutional law, supreme court ruling"
+    },
+    {
+        "id": "landmark_maneka",
+        "question": "What was the significance of the Maneka Gandhi case?",
+        "answer": "In **Maneka Gandhi v. Union of India (1978)**, the Supreme Court greatly expanded the meaning of 'Right to Life and Personal Liberty' under Article 21. It ruled that any procedure established by law must be 'just, fair, and reasonable', not arbitrary or oppressive. It also established that the right to travel abroad is part of personal liberty.",
+        "category": "Landmark Cases",
+        "keywords": "maneka gandhi, article 21, right to life, personal liberty"
+    },
+    {
+        "id": "court_trial_evidence",
+        "question": "How does a court evaluate evidence in a judgment?",
+        "answer": "Courts evaluate evidence based on the **relevancy** and **admissibility** rules of the Bharatiya Sakshya Adhiniyam (BSA). The judge considers oral testimony from witnesses, documentary evidence (contracts, logs), and digital evidence (CCTV, WhatsApp). In criminal cases, the standard of proof is 'beyond reasonable doubt', while in civil cases, it is the 'preponderance of probabilities'.",
+        "category": "Analysis",
+        "keywords": "evidence evaluation, proof standard, testimony, reasoning"
+    },
+    {
+        "id": "court_punishment_factors",
+        "question": "What factors influence a court's decision on punishment?",
+        "answer": "Sentencing is at the judge's discretion within the limits set by BNS. Factors include: (1) Gravity and nature of the offence, (2) Criminal history of the accused (prior convictions), (3) Mitigating circumstances (e.g., age, poverty, provocation), and (4) Aggravating circumstances (e.g., cruelty, motive).",
+        "category": "Analysis",
+        "keywords": "punishment factors, sentencing, reasoning, motive"
+    }
+]

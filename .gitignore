@@ -38,3 +38,5 @@ nyaya-frontend/build/
 
 # Misc
 .cache/
+
+.vscode

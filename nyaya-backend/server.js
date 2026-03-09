@@ -17,7 +17,7 @@ app.use('/api/auth', require('./src/routes/auth'));
 app.use('/api/chat', require('./src/routes/chat'));
 app.use('/api/documents', require('./src/routes/documents'));
 app.use('/api/location', require('./src/routes/location'));
-app.use('/api/services', require('./src/routes/services'));
+
 
 // Health check
 app.get('/api/health', (req, res) => {

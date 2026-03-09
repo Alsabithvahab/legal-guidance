@@ -3,7 +3,18 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
+<<<<<<< HEAD
 import { Scale, LogOut, Menu, X, Shield, Landmark } from 'lucide-react';
+=======
+import { Scale, MessageSquare, FileText, MapPin, History, LogOut, Menu, X, Shield } from 'lucide-react';
+
+const navLinks = [
+    { href: '/chat', label: 'Legal Chat', icon: MessageSquare },
+    { href: '/documents', label: 'Documents', icon: FileText },
+    { href: '/nearby', label: 'Find Help', icon: MapPin },
+    { href: '/history', label: 'History', icon: History },
+];
+>>>>>>> 9673b36577bb17aae1e478691611d87944f8d80e
 
 export default function Navbar() {
     const { user, logout } = useAuth();

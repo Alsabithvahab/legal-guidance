@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Scale, MessageSquare, FileText, MapPin, Shield, ChevronRight, Star, Users, BookOpen, Zap, Landmark, ExternalLink } from 'lucide-react';
+import { Scale, MessageSquare, FileText, MapPin, Shield, ChevronRight, Star, Users, BookOpen, Zap } from 'lucide-react';
 import { useAuth, AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 
@@ -195,7 +195,10 @@ function HomeContent() {
         </div>
       </section>
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 9673b36577bb17aae1e478691611d87944f8d80e
       {/* CTA */}
       <section style={{ padding: '80px 24px', textAlign: 'center' }}>
         <div style={{ maxWidth: '600px', margin: '0 auto' }}>

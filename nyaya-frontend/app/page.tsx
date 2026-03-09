@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Scale, MessageSquare, FileText, MapPin, Shield, ChevronRight, Star, Users, BookOpen, Zap, Landmark, ExternalLink } from 'lucide-react';
+import { Scale, MessageSquare, FileText, MapPin, Shield, ChevronRight, Star, Users, BookOpen, Zap } from 'lucide-react';
 import { useAuth, AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 
@@ -201,64 +201,6 @@ function HomeContent() {
                 <div style={{ fontSize: '0.75rem', color: '#9E9689' }}>{desc}</div>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Government Services */}
-      <section style={{ padding: '70px 24px', background: 'linear-gradient(180deg, rgba(14,14,16,0) 0%, rgba(201,162,39,0.04) 100%)', borderTop: '1px solid rgba(255,255,255,0.05)' }}>
-        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '16px', marginBottom: '48px' }}>
-            <div>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '4px 12px', borderRadius: '16px', background: 'rgba(201,162,39,0.1)', border: '1px solid rgba(201,162,39,0.2)', fontSize: '0.7rem', color: '#C9A227', fontWeight: '700', letterSpacing: '1px', marginBottom: '12px' }}>
-                <Landmark size={11} /> GOVERNMENT SERVICES
-              </div>
-              <h2 style={{ fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', fontWeight: '800', color: '#F1E8D8' }}>
-                Access <span className="gold-gradient">Central & State</span> Services
-              </h2>
-              <p style={{ color: '#9E9689', marginTop: '8px', fontSize: '0.95rem' }}>Legal aid, police portals, land records, welfare schemes &amp; more</p>
-            </div>
-            <Link href="/services" className="btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '10px 20px', fontSize: '0.88rem', whiteSpace: 'nowrap' }}>
-              View All Services <ChevronRight size={15} />
-            </Link>
-          </div>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
-            {[
-              { icon: '⚖️', name: 'e-Courts', desc: 'Check case status & court orders online', href: 'https://ecourts.gov.in' },
-              { icon: '🏛️', name: 'NALSA — Free Legal Aid', desc: 'Free legal representation for eligible citizens', href: 'https://nalsa.gov.in' },
-              { icon: '🔐', name: 'Cyber Crime Portal', desc: 'Report online fraud, identity theft & scams', href: 'https://cybercrime.gov.in' },
-              { icon: '🛡️', name: 'Consumer Helpline', desc: 'File complaints for defective products/services', href: 'https://consumerhelpline.gov.in' },
-              { icon: '📋', name: 'RTI Online Portal', desc: 'File Right to Information requests online', href: 'https://rtionline.gov.in' },
-              { icon: '🚔', name: 'Digital Police Portal', desc: 'Online FIR filing and crime reporting', href: 'https://digitalpolice.gov.in' },
-            ].map(({ icon, name, desc, href }) => (
-              <div key={name} style={{
-                padding: '20px', borderRadius: '12px', position: 'relative', overflow: 'hidden',
-                background: 'rgba(42,42,46,0.7)', border: '1px solid rgba(255,255,255,0.06)',
-                transition: 'all 0.2s ease'
-              }}
-                onMouseEnter={e => { (e.currentTarget as HTMLDivElement).style.borderColor = 'rgba(201,162,39,0.3)'; (e.currentTarget as HTMLDivElement).style.background = 'rgba(201,162,39,0.06)'; }}
-                onMouseLeave={e => { (e.currentTarget as HTMLDivElement).style.borderColor = 'rgba(255,255,255,0.06)'; (e.currentTarget as HTMLDivElement).style.background = 'rgba(42,42,46,0.7)'; }}
-              >
-                <div style={{ fontSize: '1.8rem', marginBottom: '10px' }}>{icon}</div>
-                <div style={{ fontWeight: '700', color: '#F1E8D8', fontSize: '0.88rem', marginBottom: '6px' }}>{name}</div>
-                <p style={{ fontSize: '0.75rem', color: '#9E9689', lineHeight: '1.5', marginBottom: '14px' }}>{desc}</p>
-                <div style={{ display: 'flex', gap: '6px' }}>
-                  <a href={href} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '5px 10px', borderRadius: '6px', fontSize: '0.7rem', fontWeight: '600', background: 'rgba(255,255,255,0.05)', color: '#D4CCBE', border: '1px solid rgba(255,255,255,0.08)', textDecoration: 'none' }}>
-                    <ExternalLink size={10} /> Visit
-                  </a>
-                  <Link href="/chat" style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', padding: '5px 10px', borderRadius: '6px', fontSize: '0.7rem', fontWeight: '600', background: 'rgba(201,162,39,0.1)', color: '#C9A227', border: '1px solid rgba(201,162,39,0.2)', textDecoration: 'none' }}>
-                    <MessageSquare size={10} /> Ask AI
-                  </Link>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div style={{ textAlign: 'center', marginTop: '32px' }}>
-            <Link href="/services" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', color: '#C9A227', fontSize: '0.88rem', fontWeight: '600' }}>
-              Browse all 28 States + 8 Union Territories + Central Services <ChevronRight size={14} />
-            </Link>
           </div>
         </div>
       </section>
